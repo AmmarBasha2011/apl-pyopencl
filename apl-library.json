@@ -1,0 +1,20 @@
+{
+  "name": "pyopencl",
+  "package": "pyopencl",
+  "version": "1.0.0",
+  "title": "مكتبة pyopencl — مكتبة pyopencl للغة APL للغة APL",
+  "description": "مكتبة pyopencl للغة APL. كلمات عربية للغة APL تلف حزمة pyopencl.",
+  "entry": "pyopencl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyopencl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyopencl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyopencl"
+}
