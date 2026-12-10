@@ -3,7 +3,7 @@
  "package": "pyopencl",
  "version": "1.0.0",
  "title": "مكتبة pyopencl للغة APL",
- "description": "مكتبة pyopencl للغة APL. كلمات عربية للغة APL تلف حزمة pyopencl.",
+ "description": "تشغيل الحسابات على كروت الرسوم بأسماء عربية: البرامج والمصفوفات والفرز.",
  "entry": "pyopencl_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
